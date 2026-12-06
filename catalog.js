@@ -45,4 +45,15 @@ window.GAMES = [
     version: "2.0",
     updated: "2026-11-20",
   },
+  {
+    folder: "bulldog-run",
+    title: "Bulldog Run",
+    description: "A chubby bulldog races home through the city and the park. Dodge cars, phone-zombie pedestrians, cats and a whole family of ducks, and reach your front door in 2 minutes.",
+    color: "#ffd23f",
+    tags: ["Runner", "3D", "Action"],
+    controls: "Swipe · Arrows",
+    highScoreKey: "bulldog",
+    version: "1.0",
+    updated: "2026-12-06",
+  },
 ];
