@@ -55,3 +55,11 @@ If the game saves its best score with `localStorage.setItem("arcade_" + key, sco
 ## Test locally
 
 Double-click `index.html`. It works without a server.
+
+## Support (PayPal, Revolut, Yape)
+The **♥ SUPPORT** button in the top bar opens a dialog with the PayPal and Revolut links and the Yape and Revolut QR codes.
+
+- Links: `index.html`, inside `<dialog id="support">`.
+- QR codes: `assets/support/qr-yape.jpg` and `assets/support/qr-revolut.jpg`.
+
+Only people with write access to this repository can change them. Keep the collaborator list empty (Settings → Collaborators), enable two-factor authentication on your GitHub account and do not merge pull requests that touch these files.
